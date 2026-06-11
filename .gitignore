@@ -1,0 +1,19 @@
+# React
+Task manager frontend/node_modules/
+Task manager frontend/dist/
+
+# Spring Boot
+task-manager/target/
+
+# IntelliJ
+task-manager/.idea/
+
+# VS Code
+.vscode/
+
+# Environment variables
+Task manager frontend/.env
+task-manager/.env
+
+# Mac
+.DS_Store
